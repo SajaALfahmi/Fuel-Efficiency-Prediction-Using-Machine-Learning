@@ -106,6 +106,7 @@ The models were evaluated using:
 ├── scaler.pkl
 ```
 
+[![Architecture diagram of sajaalfahmi/fuel-efficiency-prediction-using-machine-learning](https://gitdiagram.com/sajaalfahmi/fuel-efficiency-prediction-using-machine-learning/diagram.png)](https://gitdiagram.com/sajaalfahmi/fuel-efficiency-prediction-using-machine-learning?utm_source=readme&utm_medium=picture)
 
 ---
 
